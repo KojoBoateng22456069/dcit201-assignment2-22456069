@@ -110,5 +110,3 @@ export() is final so that no subclass can change the order: header, rows, footer
 
 The interface says what an exporter can do (export and give a file extension). The abstract class holds the shared state and steps. The trait is reusable code (stamp()) that any class can use, whatever its parent.
 
-## AI statement
-I used Claude (an AI assistant) to write a first version of the code and README answers for all four questions.
