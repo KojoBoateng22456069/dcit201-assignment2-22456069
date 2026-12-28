@@ -1,5 +1,5 @@
 <?php
-// Name: YOUR NAME | Student ID: YOUR ID | Question 1
+// Name: Kojo Adofo Boateng | Student ID:22456069 | Question 1
 declare(strict_types=1);
 
 require_once __DIR__ . '/StudentRecord.php';
